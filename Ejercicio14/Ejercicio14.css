@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.contenedor-principal {
+    display: flex;
+}
+.tarjeta {
+    background-color: #bbb;
+    border: 3px solid #888;
+    width: 250px;
+    text-align: center;
+    margin: 10px;
+}
+button {
+    padding: 16px;
+    margin: 0 12px;
+    background-color: #ccc;
+    border: 3px solid #888;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.65s ease 0;
+}
+button:active {
+    background-color: #aaa;
+}

@@ -1,0 +1,18 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.contenedor_tarjetas {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.tarjeta {
+    background-color: #bbb;
+    border: 3px solid #888;
+    margin: auto;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+}
